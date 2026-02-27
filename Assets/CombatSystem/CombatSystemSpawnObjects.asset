@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 928427997, guid: 3ead8c7f8efe8473b8d110669e8128d8, type: 3}
+  m_Name: CombatSystemSpawnObjects
+  m_EditorClassIdentifier: 
+  NetSpawnObjects:
+  - key: Bullet
+    gameObject: {fileID: 3760739368571958897, guid: 39cb1109a90c30c43bb5df57c5ea7570,
+      type: 3}
+  - key: Gun
+    gameObject: {fileID: 9118753274395471357, guid: a6fbe34f0ebd2634b8c78aa94686ed58,
+      type: 3}
+  - key: Sword
+    gameObject: {fileID: 8531037052629408968, guid: ad19b3f64e47e16498b8d85500aa2e95,
+      type: 3}
+  - key: Knife
+    gameObject: {fileID: 4064674389878392994, guid: 20dd62e6453da3d4985196fac8e5aed0,
+      type: 3}

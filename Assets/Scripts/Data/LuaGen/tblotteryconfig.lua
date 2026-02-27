@@ -1,0 +1,10 @@
+return
+{
+["30001"] = {id="30001",pk="lottery1",name="基础飞行伙伴盲盒",desc="48% - 小桃子（+1金币倍率），24% - 小梨子（+1.5金币倍率），16% - 小橘子（+2.5金币倍率），8% - 猕猴桃（+4.5金币倍率）， 4% - 小番茄（+10金币倍率）",icon="lottery1",cPool="peach",ucPool="pear",rPool="orange",srPool="kiwi",ssrPool="tomato",value="10",price1="320",},
+["30002"] = {id="30002",pk="lottery2",name="入门飞行伙伴盲盒",desc="48% - 小芒果（+4金币倍率），24% - 小苹果（+6金币倍率），16% - 小石榴（+10金币倍率），8% - 小辣椒（+18金币倍率）， 4% - 小香蕉（+40金币倍率）",icon="lottery2",cPool="mango",ucPool="apple",rPool="pomegranate",srPool="chili",ssrPool="banana",value="11",price1="7300",},
+["30003"] = {id="30003",pk="lottery3",name="精英飞行伙伴盲盒",desc="48% - 小黄瓜（+16金币倍率），24% - 小南瓜（+24金币倍率），16% - 哈密瓜（+40金币倍率），8% - 小椰子（+72金币倍率）， 4% - 小榴莲（+160金币倍率）",icon="lottery3",cPool="cucumber",ucPool="pumpkin",rPool="honeydew",srPool="coconut",ssrPool="durian",value="12",price1="440000",},
+["30004"] = {id="30004",pk="lottery4",name="进阶飞行伙伴盲盒",desc="48% - 小章鱼（+64金币倍率），24% - 小草莓（+96金币倍率），16% - 小菠萝（+160金币倍率），8% - 小葡萄（+288金币倍率）， 4% - 小蓝莓（+640金币倍率）",icon="lottery4",cPool="octopus",ucPool="strawberry",rPool="pineapple",srPool="grape",ssrPool="blueberry",value="13",price1="43000000",},
+["30005"] = {id="30005",pk="lottery5",name="高级飞行伙伴盲盒",desc="48% - 小西瓜（+128金币倍率），24% - 小兔子（+192金币倍率），16% - 小刺猬（+320金币倍率），8% - 卡皮巴拉（+576金币倍率）， 4% - 小象（+1280金币倍率）",icon="lottery5",cPool="watermelon",ucPool="rabbit",rPool="hedgehog",srPool="capybara",ssrPool="elephant",value="14",price1="1400000000",},
+["30006"] = {id="30006",pk="lottery7",name="至尊飞行伙伴盲盒",desc="48% - 小孔雀（+512金币倍率），24% - 小熊猫（+768金币倍率），16% - 小狐狸（+1280金币倍率），8% - 小狮子（+2304金币倍率）， 4% - 小灰狼（+5120金币倍率）",icon="lottery7",cPool="peacock",ucPool="panda",rPool="fox",srPool="lion",ssrPool="wolf",value="15",price1="81000000000",},
+["30007"] = {id="30007",pk="lottery8",name="传说飞行伙伴盲盒",desc="48% - 小老虎（+2048金币倍率），24% - 小蝎子（+3072金币倍率），16% - 小蝙蝠（+5120金币倍率），8% - 小蝴蝶（+9216金币倍率）， 4% - 小鲸鱼（+20480金币倍率）",icon="lottery8",cPool="tiger",ucPool="scorpion",rPool="bat",srPool="butterfly",ssrPool="whale",value="16",price1="8700000000000",},
+}

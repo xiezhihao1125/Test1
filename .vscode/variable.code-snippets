@@ -1,0 +1,18 @@
+{
+    "Variable types": {
+        "prefix": "---@var",
+        "scope": "lua",
+        "body": [
+            "---@var ${1:varName}:${2|varType, bool, byte, sbyte, short, ushort, int, uint, long, ulong, float, double, string, Vector2, Vector3, Vector4, Quaternion, Color|}"
+        ],
+        "description": "LuaScript 变量声明模板"
+    },
+    "Sync variable types": {
+        "prefix": "---@varSync",
+        "scope": "lua",
+        "body": [
+            "---@varSync ${1:varName}:${2|varType, bool, byte, sbyte, short, ushort, int, uint, long, ulong, float, double, string, Vector2, Vector3, Vector4, Quaternion, Color|}"
+        ],
+        "description": "LuaScript 同步变量声明模板"
+    },
+}

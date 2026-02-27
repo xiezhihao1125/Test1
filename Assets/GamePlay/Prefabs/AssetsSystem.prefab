@@ -1,0 +1,470 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5725827424225931570
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1946977474992946699}
+  - component: {fileID: 5827950330390644349}
+  - component: {fileID: 1839666674085011562}
+  m_Layer: 0
+  m_Name: AssetsSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1946977474992946699
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5725827424225931570}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5827950330390644349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5725827424225931570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 540439951, guid: 3ead8c7f8efe8473b8d110669e8128d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  NetGUID:
+    n1: 13464125731033020291
+    n2: 12687688879734916348
+--- !u!114 &1839666674085011562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5725827424225931570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -413692930, guid: c1a957cff7a534cbab677bbff81abab2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ScriptAsset: {fileID: -4320198879241519195, guid: a05ad8a9c5553064684cc2cfe5bba8e4, type: 3}
+  ParaLuaBindingData:
+  - rid: 531461502346199060
+  - rid: 531461502346199061
+  - rid: 531461502346199062
+  - rid: 531461502346199063
+  IsManualedVar: 1
+  eNetState: 0
+  autoUpdate: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 531461502346199060
+      type: {class: DouyinDic_string_UObject, ns: , asm: com.douyin.script}
+      data:
+        varName: aircrafts_ResDict
+        Data:
+        - key: airship
+          value: {fileID: 919132149155446097, guid: 992682b0a423e2c4d811ac07639acdab, type: 3}
+        - key: bee
+          value: {fileID: 919132149155446097, guid: 5e2e1641649693c4095a90431939ef66, type: 3}
+        - key: broomstick1
+          value: {fileID: 919132149155446097, guid: be85725330cbccd4aa25aff1b6357188, type: 3}
+        - key: broomstick2
+          value: {fileID: 919132149155446097, guid: dc4edcfc8067c334ba230526b1f9f489, type: 3}
+        - key: broomstick3
+          value: {fileID: 919132149155446097, guid: 57e428a4235590b48b7e77c9d360647d, type: 3}
+        - key: broomstick4
+          value: {fileID: 919132149155446097, guid: af868be8fa39a6346bdeb3e1bfed7398, type: 3}
+        - key: broomstick5
+          value: {fileID: 919132149155446097, guid: f6d57a00a6af17f45bf34d4193455f17, type: 3}
+        - key: cloud
+          value: {fileID: 919132149155446097, guid: c462d124ca068de4e9b2bfe6f8e8f9aa, type: 3}
+        - key: cookie
+          value: {fileID: 919132149155446097, guid: 469f16664bfff314d87f89f1b12e921a, type: 3}
+        - key: cube
+          value: {fileID: 919132149155446097, guid: 0aeb9262c89be154dba7172ebe3d4686, type: 3}
+        - key: flyblanket
+          value: {fileID: 919132149155446097, guid: e1e0f8505899a5946b2de17ae026a03d, type: 3}
+        - key: flybook
+          value: {fileID: 919132149155446097, guid: 11b186820a2ec9541a780ca31f05f7ce, type: 3}
+        - key: gingerbread
+          value: {fileID: 919132149155446097, guid: c5a95bdb71d02eb4f8b7ffab5e4bc5c1, type: 3}
+        - key: hat
+          value: {fileID: 919132149155446097, guid: 5176efa3a642fa04d9c94ba27538ecb9, type: 3}
+        - key: leaf
+          value: {fileID: 919132149155446097, guid: 4eabd7caf4c3e3742a76ea6f5cdcfb8d, type: 3}
+        - key: lotusleaf1
+          value: {fileID: 919132149155446097, guid: 1e1bc292750215c4fb1e5f433c1c1049, type: 3}
+        - key: lotusleaf2
+          value: {fileID: 919132149155446097, guid: 0bc29e21e2169254390a06e157121c0e, type: 3}
+        - key: lotusleaf3
+          value: {fileID: 919132149155446097, guid: 451cca15ccf7f544eb342b19ba6a9968, type: 3}
+        - key: lotusseed
+          value: {fileID: 919132149155446097, guid: e05be99684e03704aa11b11a45e1749d, type: 3}
+        - key: mapleleaf
+          value: {fileID: 919132149155446097, guid: f767113ddc3fa6242988e58042c40ff0, type: 3}
+        - key: minidrone1
+          value: {fileID: 919132149155446097, guid: 776fa6bc96ce0f74e85e600dd7b6cf10, type: 3}
+        - key: minidrone2
+          value: {fileID: 919132149155446097, guid: ac523c6fc913c9d4784abf902aacccb8, type: 3}
+        - key: minidrone3
+          value: {fileID: 919132149155446097, guid: d3a3e38a507c4024290889e944e33c50, type: 3}
+        - key: minidrone4
+          value: {fileID: 919132149155446097, guid: 15b1f560c6ddf4847a576455ad170640, type: 3}
+        - key: minidrone5
+          value: {fileID: 919132149155446097, guid: 99be7c82824e2a44bac57c8bb0bab50f, type: 3}
+        - key: mushroom1
+          value: {fileID: 919132149155446097, guid: 1b974dca0bc72fa478ab57bf756cbb6c, type: 3}
+        - key: mushroom2
+          value: {fileID: 919132149155446097, guid: cf5ca6a596220fe4cbd6700fa8de540e, type: 3}
+        - key: mushroom3
+          value: {fileID: 919132149155446097, guid: 7a8ada38c2598294186f9f9cfd4ff41c, type: 3}
+        - key: mushroom4
+          value: {fileID: 919132149155446097, guid: 2ffbe870e8b7d6a46ba8ea0aae85f375, type: 3}
+        - key: musicnote
+          value: {fileID: 919132149155446097, guid: 4eebfeb1394f6b84c93514ff2c6723b3, type: 3}
+        - key: papercrane
+          value: {fileID: 919132149155446097, guid: 793a419fbd9d0e248bbebaf9c34e4225, type: 3}
+        - key: paperplane1
+          value: {fileID: 919132149155446097, guid: 7a9170644b1a5324eb69da2d98521162, type: 3}
+        - key: paperplane2
+          value: {fileID: 919132149155446097, guid: b5386fda39e281f479efb63aa6a9e7fd, type: 3}
+        - key: paperplane3
+          value: {fileID: 919132149155446097, guid: 3180225c7acbcd54e9a37d931f8ad957, type: 3}
+        - key: paperplane4
+          value: {fileID: 919132149155446097, guid: 98d0ec563b49dae4da1b79a3ddc72f78, type: 3}
+        - key: paraglider1
+          value: {fileID: 919132149155446097, guid: 148481c21c182b343baf15e2772ca956, type: 3}
+        - key: paraglider2
+          value: {fileID: 919132149155446097, guid: 4cdaa769ee02b444d9cfe65695eea62b, type: 3}
+        - key: ray1
+          value: {fileID: 919132149155446097, guid: 73e2ea2f79036b049b4d072f20055a0f, type: 3}
+        - key: ray2
+          value: {fileID: 919132149155446097, guid: f099d00e111a83e469cdac0c0c11ccf3, type: 3}
+        - key: ray3
+          value: {fileID: 919132149155446097, guid: a8d8292424784a046a55d45f45ed22fb, type: 3}
+        - key: ray4
+          value: {fileID: 919132149155446097, guid: 5f7c72eab1d1e3b4895d2c0e89d89327, type: 3}
+        - key: rocket1
+          value: {fileID: 919132149155446097, guid: 1f6ad117edd66fb4792faa6a2246f938, type: 3}
+        - key: rocket2
+          value: {fileID: 919132149155446097, guid: 525fb34b5692d4446b792b4699684986, type: 3}
+        - key: rocket3
+          value: {fileID: 919132149155446097, guid: 850a71dbfe8315a4a936f683e6513522, type: 3}
+        - key: rocket4
+          value: {fileID: 919132149155446097, guid: 9149c96082a81064b8cadf0bea8bfa97, type: 3}
+        - key: rocket5
+          value: {fileID: 919132149155446097, guid: 499c041bc653f87449aaf1364c0bf79e, type: 3}
+        - key: skateboard1
+          value: {fileID: 919132149155446097, guid: 274bcde58ef6e0c4f9a054a478b72591, type: 3}
+        - key: skateboard2
+          value: {fileID: 919132149155446097, guid: 285df7d5e65bdda4c88c6ca6c1218700, type: 3}
+        - key: skateboard3
+          value: {fileID: 919132149155446097, guid: 7268c0d826749c341a83cfeab46a9a83, type: 3}
+        - key: UFO
+          value: {fileID: 919132149155446097, guid: b8bbbee0ed8223e4a985c9d0f8f2e521, type: 3}
+        varType: UnityEngine.GameObject
+    - rid: 531461502346199061
+      type: {class: DouyinDic_string_UObject, ns: , asm: com.douyin.script}
+      data:
+        varName: partners_ResDict
+        Data:
+        - key: apple
+          value: {fileID: 919132149155446097, guid: 1bc364b6b829f4948bb71d3376a6506c, type: 3}
+        - key: banana
+          value: {fileID: 919132149155446097, guid: bbd04849974d2f04a8d5e9ee9f657fe3, type: 3}
+        - key: bat
+          value: {fileID: 919132149155446097, guid: 196e43d4bd72776478fcab44b1087ce1, type: 3}
+        - key: blueberry
+          value: {fileID: 919132149155446097, guid: 869c17472edc3ea4ba87272fa66bbd1e, type: 3}
+        - key: butterfly
+          value: {fileID: 919132149155446097, guid: 29a0ce809d3cf634a8845a0a55bfba9e, type: 3}
+        - key: capybara
+          value: {fileID: 919132149155446097, guid: 1c7c4216f260b6d46bbcba7053d737d9, type: 3}
+        - key: chili
+          value: {fileID: 919132149155446097, guid: c600cb4543440ef4082a6c17bd0de44d, type: 3}
+        - key: coconut
+          value: {fileID: 919132149155446097, guid: 7981cf8de18e7504bad3bbe6a4faab1d, type: 3}
+        - key: crocodile
+          value: {fileID: 919132149155446097, guid: 5591a4b9899ed6c4896b0a291052d161, type: 3}
+        - key: cucumber
+          value: {fileID: 919132149155446097, guid: b8bb93c3d593d734d8b3918c7928730f, type: 3}
+        - key: deer
+          value: {fileID: 919132149155446097, guid: aa5825b9249bbc24a849acd99218e721, type: 3}
+        - key: durian
+          value: {fileID: 919132149155446097, guid: 2db5e2d2b24981f46b32f7c7c393ce1e, type: 3}
+        - key: elephant
+          value: {fileID: 919132149155446097, guid: fcbd5776e668bc3458e270ac70cbb38a, type: 3}
+        - key: fox
+          value: {fileID: 919132149155446097, guid: 8776fd3322cb6ed48acce8910a7cbbfd, type: 3}
+        - key: grape
+          value: {fileID: 919132149155446097, guid: 9a2e2758aa92c76428b1bac5ff9ff618, type: 3}
+        - key: hedgehog
+          value: {fileID: 919132149155446097, guid: 5c1a0313bde9d6c4fb497b5ecf667fa4, type: 3}
+        - key: honeydew
+          value: {fileID: 919132149155446097, guid: 899849cf474b99e4f997ca4f24cc3b46, type: 3}
+        - key: kiwi
+          value: {fileID: 919132149155446097, guid: 834af367904d3214fbdb5ab525864c26, type: 3}
+        - key: lemon
+          value: {fileID: 919132149155446097, guid: 494d58cd581fb5a46b42615bf9c467cc, type: 3}
+        - key: lion
+          value: {fileID: 919132149155446097, guid: df0af8fff06410b41a1e6690e173f45b, type: 3}
+        - key: mango
+          value: {fileID: 919132149155446097, guid: 0c15da11eb5add54f8943b1d6bd30e8d, type: 3}
+        - key: octopus
+          value: {fileID: 919132149155446097, guid: d185f9f46c33e224389af589e4782711, type: 3}
+        - key: orange
+          value: {fileID: 919132149155446097, guid: aec99dc5a77a10d44a4daac4a41526ec, type: 3}
+        - key: owl
+          value: {fileID: 919132149155446097, guid: 8a1791675375d5c46aa090ddd78c60ac, type: 3}
+        - key: panda
+          value: {fileID: 919132149155446097, guid: 73dcc9b59e910e84da08364797523291, type: 3}
+        - key: peach
+          value: {fileID: 919132149155446097, guid: 1098f540f06aa174d8068816269fda22, type: 3}
+        - key: peacock
+          value: {fileID: 919132149155446097, guid: 7d3a9dac966d3f64e9d2a04045fd8612, type: 3}
+        - key: pear
+          value: {fileID: 919132149155446097, guid: a9abe45187221c748a71852ab040b02a, type: 3}
+        - key: pineapple
+          value: {fileID: 919132149155446097, guid: 9bf386ec54a39e3449957c1918dda187, type: 3}
+        - key: pomegranate
+          value: {fileID: 919132149155446097, guid: 6dca3b154f974cd498c80d47eff56e2a, type: 3}
+        - key: pumpkin
+          value: {fileID: 919132149155446097, guid: 18027ab770ad6084f875e197314b3559, type: 3}
+        - key: rabbit
+          value: {fileID: 919132149155446097, guid: ba1172ba40131124caa3894050210975, type: 3}
+        - key: scorpion
+          value: {fileID: 919132149155446097, guid: 3d7e6cf7d887a2048bae9d861338776e, type: 3}
+        - key: strawberry
+          value: {fileID: 919132149155446097, guid: b8ac6dd017957bc4daa0068c3ec7ef0d, type: 3}
+        - key: tiger
+          value: {fileID: 919132149155446097, guid: 71416c92e8df77748b306f97598407a2, type: 3}
+        - key: tomato
+          value: {fileID: 919132149155446097, guid: bdd4092181351034cab4303eac7003ba, type: 3}
+        - key: watermelon
+          value: {fileID: 919132149155446097, guid: e8387de8d577f0243a6dab9d1eb2a062, type: 3}
+        - key: whale
+          value: {fileID: 919132149155446097, guid: 2e0bdb1a2818a9548b0576d3571476d9, type: 3}
+        - key: wolf
+          value: {fileID: 919132149155446097, guid: 270e79f68227fa84aa13e494f9853c4e, type: 3}
+        varType: UnityEngine.GameObject
+    - rid: 531461502346199062
+      type: {class: DouyinDic_string_UObject, ns: , asm: com.douyin.script}
+      data:
+        varName: spritesResDict_Item
+        Data:
+        - key: airship
+          value: {fileID: 21300000, guid: b8798875c8bcd3048b9d91926d831776, type: 3}
+        - key: bee
+          value: {fileID: 21300000, guid: 50467cd7cd44bec49a7491cb471574ac, type: 3}
+        - key: broomstick1
+          value: {fileID: 21300000, guid: a3d0aa4a678e14b42990ed5aaa212f3a, type: 3}
+        - key: broomstick2
+          value: {fileID: 21300000, guid: 9c8cb77a5246da142a2c8997f76cfd79, type: 3}
+        - key: broomstick3
+          value: {fileID: 21300000, guid: e592bb6186db1074fa52354ed67915eb, type: 3}
+        - key: broomstick4
+          value: {fileID: 21300000, guid: 24c739b237ff2524db86dcb225d4eb00, type: 3}
+        - key: broomstick5
+          value: {fileID: 21300000, guid: 684b6e9bc03a3d443a4ef3f10a179d83, type: 3}
+        - key: cloud
+          value: {fileID: 21300000, guid: 465dda3fee960ff438acf3823a6f572d, type: 3}
+        - key: cookie
+          value: {fileID: 21300000, guid: f52d8d18760e1624f9dde48e16c6bdce, type: 3}
+        - key: cube
+          value: {fileID: 21300000, guid: 74c184ea5086e1844aa0d422e17ca26b, type: 3}
+        - key: flyblanket
+          value: {fileID: 21300000, guid: 42d46db19355cda498e4e8d6b2e6247d, type: 3}
+        - key: flybook
+          value: {fileID: 21300000, guid: 8c74f476b8e3cef499b98020704b6fcd, type: 3}
+        - key: gingerbread
+          value: {fileID: 21300000, guid: 4cc0b86fee04cc242ade5c023eef1fbf, type: 3}
+        - key: hat
+          value: {fileID: 21300000, guid: 0e6929cf0890cee4f807f721b3ceec50, type: 3}
+        - key: leaf
+          value: {fileID: 21300000, guid: 2fe80952e411c6f4187a1260105d62da, type: 3}
+        - key: lotusleaf1
+          value: {fileID: 21300000, guid: 72b90949353b43f448cf7ad719023745, type: 3}
+        - key: lotusleaf2
+          value: {fileID: 21300000, guid: 20699d13e30ff584c838d32da50dc2e3, type: 3}
+        - key: lotusleaf3
+          value: {fileID: 21300000, guid: 5ba37ed103365c747969cc4ea359e07c, type: 3}
+        - key: lotusseed
+          value: {fileID: 21300000, guid: a4c8ff891f0a1ac43975928c840e3eba, type: 3}
+        - key: mapleleaf
+          value: {fileID: 21300000, guid: ec33dd99d7c97874893127d020c75752, type: 3}
+        - key: minidrone1
+          value: {fileID: 21300000, guid: 835481afd5f421647879c43ae74b47ef, type: 3}
+        - key: minidrone2
+          value: {fileID: 21300000, guid: ec1f6e0d59cfda04bab0e3520b12351a, type: 3}
+        - key: minidrone3
+          value: {fileID: 21300000, guid: d7c8e3a367fc9284c89fa0ef801936b8, type: 3}
+        - key: minidrone4
+          value: {fileID: 21300000, guid: cdc4f50d8436c2c4b994567967965077, type: 3}
+        - key: minidrone5
+          value: {fileID: 21300000, guid: edcffb0fe116e8943b51c75fc682aba4, type: 3}
+        - key: mushroom1
+          value: {fileID: 21300000, guid: e68b18f204c8bdb40b79bb8e1469ac03, type: 3}
+        - key: mushroom2
+          value: {fileID: 21300000, guid: 767f3e2a78d352444bcf367566d42261, type: 3}
+        - key: mushroom3
+          value: {fileID: 21300000, guid: 2af1db6e9f13a91498a1c00eced85154, type: 3}
+        - key: mushroom4
+          value: {fileID: 21300000, guid: bd7ba647add539148af8a3ac069e6170, type: 3}
+        - key: musicnote
+          value: {fileID: 21300000, guid: b51319c533691d7409ba755d83ff011c, type: 3}
+        - key: papercrane
+          value: {fileID: 21300000, guid: ce804101d66cb3a4bb2ad416a3db2b8c, type: 3}
+        - key: paperplane1
+          value: {fileID: 21300000, guid: aafe6df516975f74390e9efab531dec3, type: 3}
+        - key: paperplane2
+          value: {fileID: 21300000, guid: c6b452af04fbffa49995e2bbe6a8767f, type: 3}
+        - key: paperplane3
+          value: {fileID: 21300000, guid: 61c3c85c82b5e504cbd67e48d11ab339, type: 3}
+        - key: paperplane4
+          value: {fileID: 21300000, guid: 35b9774989cc78f41a773b325c55f802, type: 3}
+        - key: paraglider1
+          value: {fileID: 21300000, guid: 607734b8a41ab934789b6e5ee8ef02c5, type: 3}
+        - key: paraglider2
+          value: {fileID: 21300000, guid: 0e6f4b01b913c0148a0d756e451d8f64, type: 3}
+        - key: ray1
+          value: {fileID: 21300000, guid: 4b96eac616a086144b536c9583bdbe2c, type: 3}
+        - key: ray2
+          value: {fileID: 21300000, guid: fe2c9f19ae7d51a458bdb24aa8ef1c75, type: 3}
+        - key: ray3
+          value: {fileID: 21300000, guid: 317643a7c2eb0284e9694aa2412eb0b5, type: 3}
+        - key: ray4
+          value: {fileID: 21300000, guid: 6b862d402dc7ddf43bb4733614351542, type: 3}
+        - key: rocket1
+          value: {fileID: 21300000, guid: 3532fad25b80ccf45ab48484beef6f7b, type: 3}
+        - key: rocket2
+          value: {fileID: 21300000, guid: f2d2b30af1e45384082d92947860e9fe, type: 3}
+        - key: rocket3
+          value: {fileID: 21300000, guid: 832ddbe382ec2444f8a8a7beb3f09c69, type: 3}
+        - key: rocket4
+          value: {fileID: 21300000, guid: 97904d3d68348f94aa3b74492c0517de, type: 3}
+        - key: rocket5
+          value: {fileID: 21300000, guid: 13677aa11b539c54ca683c0686e36407, type: 3}
+        - key: skateboard1
+          value: {fileID: 21300000, guid: 5d661bf2845488c43bc0f6628b319533, type: 3}
+        - key: skateboard2
+          value: {fileID: 21300000, guid: ea966ed2fa8deb3448b79235cc32b7ce, type: 3}
+        - key: skateboard3
+          value: {fileID: 21300000, guid: c58e3957770f42d49ba4adb57b0458ad, type: 3}
+        - key: UFO
+          value: {fileID: 21300000, guid: f6ed313a1e8ee82419bdb5bf3084805d, type: 3}
+        - key: apple
+          value: {fileID: 21300000, guid: 74b18c4fa132e414cbd4283b87fe096f, type: 3}
+        - key: banana
+          value: {fileID: 21300000, guid: 9c0964b6d90986049a11819289550d72, type: 3}
+        - key: bat
+          value: {fileID: 21300000, guid: b52e49401c74f194da235493a69d97d2, type: 3}
+        - key: blueberry
+          value: {fileID: 21300000, guid: 4916a6967025ef84698a6dba0fb88e1b, type: 3}
+        - key: butterfly
+          value: {fileID: 21300000, guid: e3fe595a7d042f94b92fba91c47198d1, type: 3}
+        - key: capybara
+          value: {fileID: 21300000, guid: 68dbba6b5c942ed4a895a96da9089684, type: 3}
+        - key: chili
+          value: {fileID: 21300000, guid: 4021b6b319eab1b44a709c0e9981ea30, type: 3}
+        - key: coconut
+          value: {fileID: 21300000, guid: 45b35ff924349de47b66932cd3d97307, type: 3}
+        - key: crocodile
+          value: {fileID: 21300000, guid: 0b2d7d9a2ef1c1c4298104b11c208e5f, type: 3}
+        - key: cucumber
+          value: {fileID: 21300000, guid: 5846de0d557d0e74892d5088138e72d0, type: 3}
+        - key: deer
+          value: {fileID: 21300000, guid: ea9ced44eebf22845888e9615314e2d4, type: 3}
+        - key: durian
+          value: {fileID: 21300000, guid: d2cfe6f2c43c1294db3431165b346cb4, type: 3}
+        - key: elephant
+          value: {fileID: 21300000, guid: 119e372fcb05fae498a919f10f6d7323, type: 3}
+        - key: fox
+          value: {fileID: 21300000, guid: 2af030ba002d6d844a840f60d9b9cfaf, type: 3}
+        - key: grape
+          value: {fileID: 21300000, guid: 5b914bded6802f24ea5b902b1bdd19da, type: 3}
+        - key: hedgehog
+          value: {fileID: 21300000, guid: 12f56170e5a5ed94c899b68371c2ae79, type: 3}
+        - key: honeydew
+          value: {fileID: 21300000, guid: 6ef59b2ca08aae14c9c09055a3b22985, type: 3}
+        - key: kiwi
+          value: {fileID: 21300000, guid: e0abc9d354d21a5429f3c62b424e1c2e, type: 3}
+        - key: lemon
+          value: {fileID: 21300000, guid: 5f3fe6e208474e34a89766f11b9147c9, type: 3}
+        - key: lion
+          value: {fileID: 21300000, guid: 573d2e49ca4fa024ab8566911766f7a4, type: 3}
+        - key: mango
+          value: {fileID: 21300000, guid: f157c72b0de0429438f12f6e0ea2cd24, type: 3}
+        - key: octopus
+          value: {fileID: 21300000, guid: a6f6ab1024af7cf45813c39a38303c77, type: 3}
+        - key: orange
+          value: {fileID: 21300000, guid: 22bf776556e44574b998735ec579a1a3, type: 3}
+        - key: owl
+          value: {fileID: 21300000, guid: 940d3ee34f44b664e86b4b37374f2c3a, type: 3}
+        - key: panda
+          value: {fileID: 21300000, guid: dd8f92a8eda62b6429424652512f1ead, type: 3}
+        - key: peach
+          value: {fileID: 21300000, guid: d1343edd1e9ea2c46830cf61522f8b73, type: 3}
+        - key: peacock
+          value: {fileID: 21300000, guid: d56901598ab326941b71e550fd53c774, type: 3}
+        - key: pear
+          value: {fileID: 21300000, guid: 0b062f5abea306a42a95ba650a3ee4c6, type: 3}
+        - key: pineapple
+          value: {fileID: 21300000, guid: 6a7d8c98e44d22546bd0e2085b106f73, type: 3}
+        - key: pomegranate
+          value: {fileID: 21300000, guid: c2313cfa08f9ecf45b5b4e5173d83de0, type: 3}
+        - key: pumpkin
+          value: {fileID: 21300000, guid: 23d8a79978a40fa4fb98978889ed44ff, type: 3}
+        - key: rabbit
+          value: {fileID: 21300000, guid: 1f773ef27affcfa47a1cac44eb194259, type: 3}
+        - key: scorpion
+          value: {fileID: 21300000, guid: 26cf8f83d7260664fbf8ea58dacd7c8c, type: 3}
+        - key: strawberry
+          value: {fileID: 21300000, guid: 4e99e2e43c094b042b68832b1d4ec547, type: 3}
+        - key: tiger
+          value: {fileID: 21300000, guid: c1e01dbf28b30314699957f1104096cf, type: 3}
+        - key: tomato
+          value: {fileID: 21300000, guid: c0ffbb8542bfb194a906f188b1023b4f, type: 3}
+        - key: watermelon
+          value: {fileID: 21300000, guid: ce60e32741e3ad54ebfff1728a05c8d2, type: 3}
+        - key: whale
+          value: {fileID: 21300000, guid: c1da23a6a8894ea4ca26f5beccbee79b, type: 3}
+        - key: wolf
+          value: {fileID: 21300000, guid: 506d8492a19193e46bc2b325d9959388, type: 3}
+        varType: UnityEngine.Sprite
+    - rid: 531461502346199063
+      type: {class: DouyinDic_string_UObject, ns: , asm: com.douyin.script}
+      data:
+        varName: spritesResDict_Lottery
+        Data:
+        - key: lottery1
+          value: {fileID: 21300000, guid: 4931ec7bf55404e6d9165cc7b501d139, type: 3}
+        - key: lottery2
+          value: {fileID: 21300000, guid: 25abc762333c34c7093e5a3794d3e585, type: 3}
+        - key: lottery3
+          value: {fileID: 21300000, guid: 18a5bc1cf527c47d2a74bb6465c667cd, type: 3}
+        - key: lottery4
+          value: {fileID: 21300000, guid: 84a4ac75359204f9d94f9d4b438fcb13, type: 3}
+        - key: lottery5
+          value: {fileID: 21300000, guid: e70c0203a1389481bb9b01789f28e624, type: 3}
+        - key: lottery6
+          value: {fileID: 21300000, guid: f4d7c16da66bc4122a35f9aac6e21089, type: 3}
+        - key: lottery7
+          value: {fileID: 21300000, guid: eeb3a1d8707154490baef2f9c0e29f23, type: 3}
+        - key: lottery8
+          value: {fileID: 21300000, guid: 8e6cc967910804547ad62c48e16a0712, type: 3}
+        varType: UnityEngine.Sprite

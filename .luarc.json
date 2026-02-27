@@ -1,0 +1,33 @@
+{
+    "workspace": {
+        "library": [
+            "${workspaceFolder}/LuaLS/Meta"
+        ],
+        "ignoreDir": [
+            "${workspaceFolder}/LuaLS"
+        ],
+        "preloadFileSize": 100,
+        "checkThirdParty": "false"
+    },
+    "runtime.plugin": "${workspaceFolder}/LuaLS/Plugins/main.lua",
+    "diagnostics": {
+        "enable": true,
+        "severity": {
+            "assign-type-mismatch": "Error",
+            "param-type-mismatch": "Error"
+        },
+        "libraryFiles": "Disable",
+        "ignoredFiles": "Disable"
+    },
+    "hint.enable": true,
+    "hover.enable": true,
+    "completion":{
+        "enable": true,
+        "callSnippet": "Replace",
+        "displayContext": 0
+    },
+    "misc.parameters": [
+        // "--develop=true",
+        // "--loglevel=trace"
+    ]
+}

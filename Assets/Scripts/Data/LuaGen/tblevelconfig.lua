@@ -1,0 +1,8 @@
+return
+{
+["10001"] = {levelId="10001",levelPk="level1",levelOrder="1",difficulty="1",startSpawnPositionX="0",startSpawnPositionY="0",startSpawnPositionZ="1005",clearSpawnPositionX="0",clearSpawnPositionY="0",clearSpawnPositionZ="2005",rewardQuantity1="1",reItemPk="1008",rewardQuantity2="2",},
+["10002"] = {levelId="10002",levelPk="level2",levelOrder="2",difficulty="10",startSpawnPositionX="0",startSpawnPositionY="0",startSpawnPositionZ="1005",clearSpawnPositionX="0",clearSpawnPositionY="0",clearSpawnPositionZ="2005",rewardQuantity1="5",reItemPk="1008",rewardQuantity2="10",},
+["10003"] = {levelId="10003",levelPk="level3",levelOrder="3",difficulty="100",startSpawnPositionX="0",startSpawnPositionY="0",startSpawnPositionZ="1005",clearSpawnPositionX="0",clearSpawnPositionY="0",clearSpawnPositionZ="2005",rewardQuantity1="10",reItemPk="1008",rewardQuantity2="100",},
+["10004"] = {levelId="10004",levelPk="level4",levelOrder="4",difficulty="1000",startSpawnPositionX="0",startSpawnPositionY="0",startSpawnPositionZ="1005",clearSpawnPositionX="0",clearSpawnPositionY="0",clearSpawnPositionZ="2005",rewardQuantity1="15",reItemPk="1008",rewardQuantity2="1000",},
+["10005"] = {levelId="10005",levelPk="level5",levelOrder="5",difficulty="10000",startSpawnPositionX="0",startSpawnPositionY="0",startSpawnPositionZ="1005",clearSpawnPositionX="0",clearSpawnPositionY="0",clearSpawnPositionZ="2005",rewardQuantity1="30",reItemPk="1008",rewardQuantity2="5000",},
+}

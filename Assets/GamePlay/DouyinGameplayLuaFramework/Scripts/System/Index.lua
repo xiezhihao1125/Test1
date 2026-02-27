@@ -1,0 +1,33 @@
+-- 埋点系统
+require "EvtMsgSystem.EvtMsgSystem"
+require "ConfigSystem.ConfigSystem"
+require "AudioSystem.AudioSystem"
+require "EvtMsgSystem.EventTrackingManager"
+-- Buff System（BuffDefine必须在BuffConfig之前）
+--require "BuffSystem.BuffDefine"
+--require "BuffSystem.BuffConfig"
+require "BuffSystem.Buff.Buff_Base"
+require "UISystem.UISystem"
+require "AnimSystem.AnimSystem"
+-- DataStore System（DataStoreProcesser必须在DataStoreSystem之前）
+require "DataStoreSystem.DataStoreProcesser"
+require "DataStoreSystem.DataStoreSystem"
+-- GameStateMachine
+require "GameStateMachine.GameStateBase"
+require "GameStateMachine.GameStateMachine"
+require "GameStateMachine.Sample.GameStateType"
+require "GameStateMachine.Sample.State.GameReadyState"
+require "GameStateMachine.Sample.State.GameBattleState"
+require "GameStateMachine.Sample.State.GameSettleState"
+-- PlayerStateMachine
+require "PlayerStateMachine.PlayerStateBase"
+require "PlayerStateMachine.PlayerStateMachine"
+require "PlayerStateMachine.Sample.PlayerStateType"
+require "PlayerStateMachine.Sample.State.PlayerNormalState"
+require "PlayerStateMachine.Sample.State.PlayerBattleState"
+require "PlayerStateMachine.Sample.State.PlayerSettleState"
+-- LevelSystem
+require "LevelSystem.LevelSystem"
+-- TimerSystem
+require "TimerSystem.Timer"
+require "TimerSystem.TimerSystem"

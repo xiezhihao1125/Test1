@@ -1,0 +1,58 @@
+[
+    {
+        "activityID": "60001",
+        "activityName": "上线前测试活动",
+        "activityTime": "2025.12.1:00:00:00-2025.12.2:23:59:59",
+        "eventAmount": "49",
+        "eventInterval": "1800"
+    },
+    {
+        "activityID": "60002",
+        "activityName": "【正式】首周工作日活动",
+        "activityTime": "2025.12.3:00:00:00-2025.12.4:23:59:59",
+        "eventAmount": "49",
+        "eventInterval": "3200"
+    },
+    {
+        "activityID": "60003",
+        "activityName": "【正式】首周周末活动",
+        "activityTime": "2025.12.5:00:00:00-2025.12.7:23:59:59",
+        "eventAmount": "145",
+        "eventInterval": "1800"
+    },
+    {
+        "activityID": "60004",
+        "activityName": "【正式】第二周日常活动",
+        "activityTime": "2025.12.8:00:00:00-2025.12.11:23:59:59",
+        "eventAmount": "97",
+        "eventInterval": "3200"
+    },
+    {
+        "activityID": "60005",
+        "activityName": "【正式】第二周周末活动",
+        "activityTime": "2025.12.12:00:00:00-2025.12.14:23:59:59",
+        "eventAmount": "145",
+        "eventInterval": "1800"
+    },
+    {
+        "activityID": "60006",
+        "activityName": "【正式】长期日常活动",
+        "activityTime": "2025.12.15:00:00:00-2025.12.30:23:59:59",
+        "eventAmount": "385",
+        "eventInterval": "3200"
+    },
+    {
+        "activityID": "60007",
+        "activityName": "【正式】元旦活动",
+        "activityTime": "2025.12.31:00:00:00-2026.1.4:23:59:59",
+        "eventAmount": "241",
+        "eventInterval": "1800"
+    },
+    {
+        "activityID": "60008",
+        "activityName": "【正式】长期日常活动",
+        "activityTime": "2026.1.5:00:00:00-2026.2.2:23:59:59",
+        "eventAmount": "720",
+        "eventInterval": "3200"
+    }
+]

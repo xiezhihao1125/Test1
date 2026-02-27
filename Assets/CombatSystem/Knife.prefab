@@ -1,0 +1,639 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4064674389878392994
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6629264042013843023}
+  - component: {fileID: 3096628579097724473}
+  - component: {fileID: 301073575472779594}
+  - component: {fileID: 4055854026563130267}
+  - component: {fileID: 2479763041160087762}
+  - component: {fileID: 5251994873296484024}
+  - component: {fileID: 2989715413675948649}
+  - component: {fileID: 3377204709486855121}
+  m_Layer: 0
+  m_Name: Knife
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6629264042013843023
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064674389878392994}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9117983341720286059}
+  - {fileID: 4070493816701270804}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &3096628579097724473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064674389878392994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 540439951, guid: 3ead8c7f8efe8473b8d110669e8128d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  NetGUID:
+    n1: 9850766798421143057
+    n2: 6233544721521170697
+--- !u!114 &301073575472779594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064674389878392994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1992658528, guid: 3ead8c7f8efe8473b8d110669e8128d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &4055854026563130267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064674389878392994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -413692930, guid: c1a957cff7a534cbab677bbff81abab2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ScriptAsset: {fileID: -4320198879241519195, guid: e2b9adb4fbea36446bfea0cc2e273484,
+    type: 3}
+  ParaLuaBindingData:
+  - rid: 4753115645368598636
+  - rid: 4753115740164587524
+  - rid: 4753115645368598638
+  - rid: 4753115784144748562
+  IsManualedVar: 1
+  eNetState: 0
+  autoUpdate: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 4753115645368598636
+      type: {class: DouyinLuaDataFloat, ns: , asm: com.douyin.script}
+      data:
+        varName: Damage
+        Data: 10
+    - rid: 4753115645368598638
+      type: {class: DouyinLuaDataUObject, ns: , asm: com.douyin.script}
+      data:
+        varName: SlashAnimation
+        Data: {fileID: 7400006, guid: d77b6bb5790145a4083af47fc5a30826, type: 3}
+        varType: UnityEngine.AnimationClip
+    - rid: 4753115740164587524
+      type: {class: DouyinLuaDataFloat, ns: , asm: com.douyin.script}
+      data:
+        varName: AttackCD
+        Data: 2
+    - rid: 4753115784144748562
+      type: {class: DouyinLuaDataNetInt, ns: , asm: com.douyin.script}
+      data:
+        varName: GenerateID
+        Data: 0
+--- !u!114 &2479763041160087762
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064674389878392994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -413692930, guid: c1a957cff7a534cbab677bbff81abab2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ScriptAsset: {fileID: -4320198879241519195, guid: 457c65510a55d504d85a4192153de48d,
+    type: 3}
+  ParaLuaBindingData:
+  - rid: 4753115645368598646
+  - rid: 4753115645368598647
+  - rid: 4753115645368598648
+  - rid: 4753115645368598649
+  - rid: 4753115645368598650
+  - rid: 4753115645368598651
+  - rid: 4753115645368598652
+  - rid: 4753115645368598653
+  - rid: 4753115645368598654
+  - rid: 4753115645368598655
+  - rid: 4753115645368598656
+  - rid: 4753115645368598657
+  - rid: 4753115645368598658
+  - rid: 4753115645368598659
+  - rid: 4753115645368598660
+  - rid: 4753115645368598661
+  IsManualedVar: 1
+  eNetState: 0
+  autoUpdate: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 4753115645368598646
+      type: {class: DouyinLuaDataEnum, ns: , asm: com.douyin.script}
+      data:
+        varName: InteractionType
+        varType: InteractionType
+        EnumStr: Range
+        eData:
+          rid: 4753115645368598662
+    - rid: 4753115645368598647
+      type: {class: DouyinLuaDataFloat, ns: , asm: com.douyin.script}
+      data:
+        varName: InteractionRange
+        Data: 1.5
+    - rid: 4753115645368598648
+      type: {class: DouyinLuaDataUObject, ns: , asm: com.douyin.script}
+      data:
+        varName: InteractionArea
+        Data: {fileID: 0}
+        varType: UnityEngine.Collider
+    - rid: 4753115645368598649
+      type: {class: DouyinLuaDataEnum, ns: , asm: com.douyin.script}
+      data:
+        varName: InteractionMode
+        varType: Interaction3DType
+        EnumStr: Click
+        eData:
+          rid: 4753115645368598663
+    - rid: 4753115645368598650
+      type: {class: DouyinLuaDataSObject, ns: , asm: com.douyin.script}
+      data:
+        varName: HandButton
+        Data:
+          rid: 4753115645368598664
+        varType: DouyinButton
+    - rid: 4753115645368598651
+      type: {class: DouyinLuaDataUObject, ns: , asm: com.douyin.script}
+      data:
+        varName: RightLocation
+        Data: {fileID: 4070493816701270804}
+        varType: UnityEngine.Transform
+    - rid: 4753115645368598652
+      type: {class: DouyinLuaDataVarBoolean, ns: , asm: com.douyin.script}
+      data:
+        varName: AllowDrop
+        Data: 1
+    - rid: 4753115645368598653
+      type: {class: DouyinLuaDataVarBoolean, ns: , asm: com.douyin.script}
+      data:
+        varName: AllowTheft
+        Data: 0
+    - rid: 4753115645368598654
+      type: {class: DouyinLuaDataVarBoolean, ns: , asm: com.douyin.script}
+      data:
+        varName: DropDestroy
+        Data: 0
+    - rid: 4753115645368598655
+      type: {class: DouyinLuaDataFloat, ns: , asm: com.douyin.script}
+      data:
+        varName: DestroyTime
+        Data: 5
+    - rid: 4753115645368598656
+      type: {class: DouyinLuaDataEnum, ns: , asm: com.douyin.script}
+      data:
+        varName: MainButtonType
+        varType: MainInteractButtonType
+        EnumStr: Button
+        eData:
+          rid: 4753115645368598665
+    - rid: 4753115645368598657
+      type: {class: DouyinLuaDataVarBoolean, ns: , asm: com.douyin.script}
+      data:
+        varName: IsShowMainButton
+        Data: 1
+    - rid: 4753115645368598658
+      type: {class: DouyinLuaDataSObject, ns: , asm: com.douyin.script}
+      data:
+        varName: MainButton
+        Data:
+          rid: 4753115645368598666
+        varType: DouyinButton
+    - rid: 4753115645368598659
+      type: {class: DouyinLuaDataSObject, ns: , asm: com.douyin.script}
+      data:
+        varName: MainJoyStick
+        Data:
+          rid: 4753115645368598667
+        varType: DouyinJoyStick
+    - rid: 4753115645368598660
+      type: {class: DouyinLuaDataVarBoolean, ns: , asm: com.douyin.script}
+      data:
+        varName: IsShowFirstSubButton
+        Data: 0
+    - rid: 4753115645368598661
+      type: {class: DouyinLuaDataSObject, ns: , asm: com.douyin.script}
+      data:
+        varName: FirstSubButton
+        Data:
+          rid: 4753115645368598668
+        varType: DouyinButton
+    - rid: 4753115645368598662
+      type: {class: InteractionType, ns: , asm: com.douyin.world}
+      data:
+        value__: 0
+    - rid: 4753115645368598663
+      type: {class: Interaction3DType, ns: , asm: com.douyin.world}
+      data:
+        value__: 0
+    - rid: 4753115645368598664
+      type: {class: DouyinButton, ns: , asm: com.douyin.script}
+      data:
+        Param:
+          ButtonVarName: HandButton
+          Title: "\u62FE\u53D6\u6309\u94AE\u8BBE\u7F6E"
+          ButtonFlags: 1
+          DefaultText: "\u62FE\u53D6"
+          DefaultTextColor: {r: 0.03137255, g: 0.023529412, b: 0.13725491, a: 1}
+          TextLimitCharCount: 14
+          NormalImageText: "\u6309\u94AE\u56FE\u6807"
+          NormalImageTooltip: "\u63A8\u8350\u5C3A\u5BF872*72"
+          NormalBackgroundImageText: "\u6309\u94AE\u5E95\u677F"
+          NormalBackgroundImageTooltip: "\u63A8\u8350\u5C3A\u5BF8372*84"
+          TextColorDesc: "\u6587\u672C\u989C\u8272"
+          TextDesc: "\u6309\u94AE\u6587\u672C"
+          Index: -1
+        Transition: 1
+        Colors:
+          normalColor: {r: 1, g: 1, b: 1, a: 1}
+          pressedColor: {r: 0, g: 0, b: 0, a: 0}
+          disabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+        SpriteState:
+          Param:
+            ButtonVarName: HandButton
+            Title: "\u62FE\u53D6\u6309\u94AE\u8BBE\u7F6E"
+            ButtonFlags: 1
+            DefaultText: "\u62FE\u53D6"
+            DefaultTextColor: {r: 0.03137255, g: 0.023529412, b: 0.13725491, a: 1}
+            TextLimitCharCount: 14
+            NormalImageText: "\u6309\u94AE\u56FE\u6807"
+            NormalImageTooltip: "\u63A8\u8350\u5C3A\u5BF872*72"
+            NormalBackgroundImageText: "\u6309\u94AE\u5E95\u677F"
+            NormalBackgroundImageTooltip: "\u63A8\u8350\u5C3A\u5BF8372*84"
+            TextColorDesc: "\u6587\u672C\u989C\u8272"
+            TextDesc: "\u6309\u94AE\u6587\u672C"
+            Index: -1
+          normalImage: {fileID: 0}
+          normalBackgroundImage: {fileID: 0}
+        ButtonText: 1
+        Text: "\u62FE\u53D6"
+        TextSize: 26
+        TextColor: {r: 0.03137255, g: 0.023529412, b: 0.13725491, a: 1}
+        ButtonActions: []
+    - rid: 4753115645368598665
+      type: {class: MainInteractButtonType, ns: , asm: com.douyin.world}
+      data:
+        value__: 0
+    - rid: 4753115645368598666
+      type: {class: DouyinButton, ns: , asm: com.douyin.script}
+      data:
+        Param:
+          ButtonVarName: MainButton
+          Title: "\u4E3B\u529F\u80FD\u6309\u94AE\u8BBE\u7F6E"
+          ButtonFlags: 14
+          DefaultText: 
+          DefaultTextColor: {r: 1, g: 1, b: 1, a: 1}
+          TextLimitCharCount: 4
+          NormalImageText: "\u6309\u94AE\u56FE\u6807"
+          NormalImageTooltip: "\u63A8\u8350\u5C3A\u5BF8144*144"
+          NormalBackgroundImageText: "\u6309\u94AE\u5E95\u677F"
+          NormalBackgroundImageTooltip: "\u63A8\u8350\u5C3A\u5BF8372*84"
+          TextColorDesc: "\u6587\u672C\u989C\u8272"
+          TextDesc: "\u6309\u94AE\u6587\u672C"
+          Index: -1
+        Transition: 1
+        Colors:
+          normalColor: {r: 1, g: 1, b: 1, a: 1}
+          pressedColor: {r: 0, g: 0, b: 0, a: 0}
+          disabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+        SpriteState:
+          Param:
+            ButtonVarName: MainButton
+            Title: "\u4E3B\u529F\u80FD\u6309\u94AE\u8BBE\u7F6E"
+            ButtonFlags: 14
+            DefaultText: 
+            DefaultTextColor: {r: 1, g: 1, b: 1, a: 1}
+            TextLimitCharCount: 4
+            NormalImageText: "\u6309\u94AE\u56FE\u6807"
+            NormalImageTooltip: "\u63A8\u8350\u5C3A\u5BF8144*144"
+            NormalBackgroundImageText: "\u6309\u94AE\u5E95\u677F"
+            NormalBackgroundImageTooltip: "\u63A8\u8350\u5C3A\u5BF8372*84"
+            TextColorDesc: "\u6587\u672C\u989C\u8272"
+            TextDesc: "\u6309\u94AE\u6587\u672C"
+            Index: -1
+          normalImage: {fileID: 21300000, guid: cee8f4a757619b347bf6dcff95bb5a47,
+            type: 3}
+          normalBackgroundImage: {fileID: 0}
+        ButtonText: 0
+        Text: 
+        TextSize: 26
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        ButtonActions:
+        - varName: 
+          Data: {fileID: 4055854026563130267}
+          methodName: Slash
+    - rid: 4753115645368598667
+      type: {class: DouyinJoyStick, ns: , asm: com.douyin.world}
+      data:
+        interactable: 0
+        backgroundImage: {fileID: 0}
+        frontgroundImage: {fileID: 0}
+    - rid: 4753115645368598668
+      type: {class: DouyinButton, ns: , asm: com.douyin.script}
+      data:
+        Param:
+          ButtonVarName: FirstSubButton
+          Title: "\u526F\u529F\u80FD\u6309\u94AE\u8BBE\u7F6E"
+          ButtonFlags: 14
+          DefaultText: 
+          DefaultTextColor: {r: 1, g: 1, b: 1, a: 1}
+          TextLimitCharCount: 4
+          NormalImageText: "\u6309\u94AE\u56FE\u6807"
+          NormalImageTooltip: "\u63A8\u8350\u5C3A\u5BF8144*144"
+          NormalBackgroundImageText: "\u6309\u94AE\u5E95\u677F"
+          NormalBackgroundImageTooltip: "\u63A8\u8350\u5C3A\u5BF8372*84"
+          TextColorDesc: "\u6587\u672C\u989C\u8272"
+          TextDesc: "\u6309\u94AE\u6587\u672C"
+          Index: -1
+        Transition: 1
+        Colors:
+          normalColor: {r: 1, g: 1, b: 1, a: 1}
+          pressedColor: {r: 0, g: 0, b: 0, a: 0}
+          disabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+        SpriteState:
+          Param:
+            ButtonVarName: FirstSubButton
+            Title: "\u526F\u529F\u80FD\u6309\u94AE\u8BBE\u7F6E"
+            ButtonFlags: 14
+            DefaultText: 
+            DefaultTextColor: {r: 1, g: 1, b: 1, a: 1}
+            TextLimitCharCount: 4
+            NormalImageText: "\u6309\u94AE\u56FE\u6807"
+            NormalImageTooltip: "\u63A8\u8350\u5C3A\u5BF8144*144"
+            NormalBackgroundImageText: "\u6309\u94AE\u5E95\u677F"
+            NormalBackgroundImageTooltip: "\u63A8\u8350\u5C3A\u5BF8372*84"
+            TextColorDesc: "\u6587\u672C\u989C\u8272"
+            TextDesc: "\u6309\u94AE\u6587\u672C"
+            Index: -1
+          normalImage: {fileID: 0}
+          normalBackgroundImage: {fileID: 0}
+        ButtonText: 1
+        Text: "\u6325\u780D"
+        TextSize: 26
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        ButtonActions:
+        - varName: 
+          Data: {fileID: 4055854026563130267}
+          methodName: Attack
+--- !u!54 &5251994873296484024
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064674389878392994}
+  serializedVersion: 2
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!65 &2989715413675948649
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064674389878392994}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.1, y: 0.6288462, z: 0.05043765}
+  m_Center: {x: 0, y: 0.3214036, z: -0.00565451}
+--- !u!82 &3377204709486855121
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064674389878392994}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 4826e5bb3726fa7468162ee37bcc3899, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 0.5
+  MaxDistance: 2
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!1 &4065579620764151761
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4070493816701270804}
+  m_Layer: 0
+  m_Name: HandPos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4070493816701270804
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4065579620764151761}
+  m_LocalRotation: {x: -0.01128953, y: 0.9650065, z: -0.04213311, w: -0.25857264}
+  m_LocalPosition: {x: -0.03, y: 0.06, z: 0.01}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6629264042013843023}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 5, y: 210, z: 0}
+--- !u!1001 &8719862743854208128
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 6629264042013843023}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 373561e1fb9b5d8428c9855511fbb907,
+        type: 3}
+      propertyPath: m_Name
+      value: sm_machete_01
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 373561e1fb9b5d8428c9855511fbb907, type: 3}
+--- !u!4 &9117983341720286059 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 373561e1fb9b5d8428c9855511fbb907,
+    type: 3}
+  m_PrefabInstance: {fileID: 8719862743854208128}
+  m_PrefabAsset: {fileID: 0}

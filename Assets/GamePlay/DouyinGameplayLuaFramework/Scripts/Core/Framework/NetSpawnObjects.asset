@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 928427997, guid: 3ead8c7f8efe8473b8d110669e8128d8, type: 3}
+  m_Name: NetSpawnObjects
+  m_EditorClassIdentifier: 
+  NetSpawnObjects:
+  - key: NetworkBuff
+    gameObject: {fileID: 5349844019719620395, guid: 6557fe5bd55124e3aa23c0ff4f1fc91e,
+      type: 3}
+  - key: "\u7EB8\u6761"
+    gameObject: {fileID: 3855050343151795407, guid: e23b5c72efc2bc64096fb163c7bdd3f7,
+      type: 3}

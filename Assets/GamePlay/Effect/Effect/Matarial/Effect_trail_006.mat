@@ -1,0 +1,252 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Effect_trail_006
+  m_Shader: {fileID: 4800000, guid: 177d211b8fc71254fb49391edb3be4e7, type: 3}
+  m_ValidKeywords:
+  - _KEYWORD2_TEXTURE
+  - _KEYWORD4_SOFT
+  - _KEYWORD5_ON
+  m_InvalidKeywords:
+  - _BLEND_NONE
+  - _USETEXTUREALPHA_ON
+  - _USETEXTUREMASKALPHA_ON
+  - _UV_GRADIENT_NONE
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissolveTexture:
+        m_Texture: {fileID: 2800000, guid: 5301b388da6485148b12f4f08a2a4971, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionTexture:
+        m_Texture: {fileID: 2800000, guid: 0a46b2b184d325a4d9ca3fac97495c79, type: 3}
+        m_Scale: {x: 2, y: 2}
+        m_Offset: {x: 0, y: 0}
+    - _FlowTexture:
+        m_Texture: {fileID: 2800000, guid: 09a89b6cac638d6419cc1c2588fb3eaf, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MText:
+        m_Texture: {fileID: 2800000, guid: 9ec409275afe34b4484cc7bdd32313cb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: d1c556dac980992498820f332b10f5d3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_Tex:
+        m_Texture: {fileID: 2800000, guid: 41352d2a36329c548a3bc3343582f61c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureMaskAlpha:
+        m_Texture: {fileID: 2800000, guid: 990426196cc6d264784eac08d855a648, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample13:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample6:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample7:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample8:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texturemm:
+        m_Texture: {fileID: 2800000, guid: c8e616808a6c82e4781b1ed4319ed157, type: 3}
+        m_Scale: {x: 1, y: 2}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaCutoff: 0.5
+    - _BaseTex_Strength: 2
+    - _BaseTex_U_Speed: -3
+    - _BaseTex_V_Speed: 0
+    - _Blend: 0
+    - _BlendOp: 0
+    - _Blend_Mode: 1
+    - _BumpScale: 1
+    - _CameraFadingEnabled: 0
+    - _CameraFarFadeDistance: 2
+    - _CameraNearFadeDistance: 1
+    - _ColorMode: 0
+    - _Cull: 2
+    - _CullMode: 2
+    - _Cutoff: 0.5
+    - _CutoutMax: 0.1
+    - _CutoutMin: 0
+    - _DetailNormalMapScale: 1
+    - _Dissolve_Tex_U_Speed: 0
+    - _Dissolve_Tex_V_Speed: 0
+    - _DistortionBlend: 0.5
+    - _DistortionEnabled: 0
+    - _DistortionStrength: 1
+    - _DistortionStrengthScaled: 0
+    - _Disturbance_Tex_Rotation: 0
+    - _Disturbance_Tex_U_Speed: -1
+    - _Disturbance_Tex_V_Speed: 0
+    - _DstBlend: 1
+    - _EmissionEnabled: 0
+    - _EmissiveMultiply: 3
+    - _FlipbookMode: 0
+    - _Float0: 0.5
+    - _Float1: 0
+    - _Float10: 0
+    - _Float11: 1
+    - _Float12: 0
+    - _Float14: 0
+    - _Float19: 0
+    - _Float2: -0.1
+    - _Float20: 0
+    - _Float21: 0
+    - _Float23: 0
+    - _Float24: 0
+    - _Float25: 0
+    - _Float26: 0
+    - _Float28: 0
+    - _Float29: 0
+    - _Float3: 0
+    - _Float32: 0
+    - _Float33: 0
+    - _Float34: 1
+    - _Float39: 0
+    - _Float4: 0
+    - _Float43: 0
+    - _Float45: 0
+    - _Float6: 2
+    - _Float64: 0
+    - _Float67: 0
+    - _Float68: 0
+    - _Float7: 0
+    - _Float75: 0
+    - _Float78: 1
+    - _Float8: 0
+    - _Flow: 0.5
+    - _Fresnel_Strength: 0
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _InvFade: 3
+    - _Keyword0: 0
+    - _Keyword1: 0
+    - _Keyword2: 1
+    - _Keyword3: 0
+    - _Keyword4: 0
+    - _Keyword5: 1
+    - _Keyword6: 0
+    - _Keyword9: 0
+    - _LightingEnabled: 0
+    - _MainTexturePower: 1
+    - _Metallic: 0
+    - _Mode: 0
+    - _NoiseMultiply: 8
+    - _NoiseTimeScale: 0
+    - _OcclusionStrength: 1
+    - _OpacityMultiply: 1
+    - _Open_Model_Softedge: 0
+    - _Parallax: 0.02
+    - _SmoothnessTextureChannel: 0
+    - _SoftParticlesEnabled: 0
+    - _SoftParticlesFarFadeDistance: 1
+    - _SoftParticlesNearFadeDistance: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 5
+    - _TimeScale: 2
+    - _TimeScale1: 2.5
+    - _TimeScale2: 0
+    - _UVGradientOffset1: 0
+    - _UVSec: 0
+    - _UV_Gradient: 0
+    - _UseDissolve: 0
+    - _UseEmission: 0
+    - _UseGradientAlpha: 0
+    - _UseTextureAlpha: 1
+    - _UseTextureMaskAlpha: 1
+    - _Vertex_Offset_Strength: 0
+    - _ZWrite: 1
+    m_Colors:
+    - _Base_Tex_Color: {r: 1, g: 1, b: 1, a: 1}
+    - _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
+    - _Color: {r: 2.6082377, g: 2.6082377, b: 2.6082377, a: 1}
+    - _Color0: {r: 1, g: 1, b: 1, a: 1}
+    - _Color1: {r: 1, g: 1, b: 1, a: 1}
+    - _Color2: {r: 1, g: 1, b: 1, a: 1}
+    - _Color3: {r: 1, g: 1, b: 1, a: 1}
+    - _ColorAddSubDiff: {r: 1, g: 0, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _MainTiling: {r: 0.85, g: 2, b: 0, a: 0}
+    - _MainTilingOffset: {r: 0.8, g: 1, b: 0, a: 0}
+    - _Scroll_Dir: {r: -0.5, g: 0, b: 0, a: 0}
+    - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
+    - _TintColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Vector11: {r: 0, g: 0, b: 0, a: 0}
+    - _Vector8: {r: 0, g: 0, b: 0, a: 0}
+    - _Vertex_Offset_XYZ: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []

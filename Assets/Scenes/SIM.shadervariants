@@ -1,0 +1,328 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!200 &20000000
+ShaderVariantCollection:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SIM
+  m_Shaders:
+  - first: {fileID: 10770, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+      - keywords: UNITY_UI_ALPHACLIP
+        passType: 0
+  - first: {fileID: 66, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 103, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 9000, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 9001, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 9002, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 9003, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 9004, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 9007, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 9101, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 9103, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: c17132b1f77d20942aa75f8429c0f8bc, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: d6dae50ee9e1bfa4db75f19f99355220, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: 65df88701913c224d95fc554db28381a, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: e7857e9d0c934dc4f83f270f8447b006, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: e6e9a19c3678ded42a3bc431ebef7dbd, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+      - keywords: 
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: 
+        passType: 13
+  - first: {fileID: 4800000, guid: 36e335017ad71d54fbb10842863188ae, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: 211feea29a4364d27bca96926245669d, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: FOG_LINEAR
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: 
+        passType: 13
+      - keywords: FOG_LINEAR
+        passType: 13
+      - keywords: FOG_LINEAR _ADDITIONAL_LIGHTS _MAIN_LIGHT_SHADOWS
+        passType: 13
+      - keywords: FOG_LINEAR _ADDITIONAL_LIGHTS _MAIN_LIGHT_SHADOWS_CASCADE
+        passType: 13
+  - first: {fileID: 4800000, guid: 20ea9bde43ea3954483445719ce71449, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+      - keywords: _USEMASK1_ON
+        passType: 13
+      - keywords: _USEMASK1_ON _USEMASK2_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: bab4ca30aeb844b45a18b5facfcd51cd, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+      - keywords: _USEMASK1_ON
+        passType: 13
+      - keywords: _USEMASK2_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: 06b7f1d928fb3cc40b417a136772e9b3, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+  - first: {fileID: 4800000, guid: d384d1968e1b44c15a6e0e6062ffce4b, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: e7874ed38d18b044c9e5e11d59e0c2de, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: _USECUBEMAP_ON _USENORMALMAP_ON
+        passType: 11
+      - keywords: 
+        passType: 13
+      - keywords: _USECUBEMAP_ON _USENORMALMAP_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: 177d211b8fc71254fb49391edb3be4e7, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+      - keywords: _KEYWORD2_TEXTURE _KEYWORD4_SOFT
+        passType: 13
+      - keywords: _KEYWORD2_TEXTURE _KEYWORD4_SOFT _KEYWORD5_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: eeedaff7279991b41bd7d7e0945a37a0, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 1
+      - keywords: 
+        passType: 2
+      - keywords: 
+        passType: 4
+      - keywords: 
+        passType: 5
+      - keywords: 
+        passType: 6
+      - keywords: 
+        passType: 7
+      - keywords: 
+        passType: 8
+      - keywords: 
+        passType: 10
+      - keywords: 
+        passType: 11
+      - keywords: 
+        passType: 13
+      - keywords: _USENORMALMAP_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: 0146fc9b19243214f8313970820e4433, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+      - keywords: _USEMASK1_ON _USEMASK2_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: 73c1a27b3be1d3a46b79ff4963c348f3, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: _USECUBEMAP_ON
+        passType: 11
+      - keywords: 
+        passType: 13
+      - keywords: _USECUBEMAP_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: 8e4710b12a58a4597b4bb6bd12aacd9a, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+      - keywords: _EMISSION
+        passType: 13
+  - first: {fileID: 4800000, guid: c345d89f25f15284a9f027c63d35bcd7, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: 
+        passType: 13
+  - first: {fileID: 4800000, guid: 0f16d978573816e49a81611855840082, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: FOG_LINEAR
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: 
+        passType: 13
+      - keywords: FOG_LINEAR _ADDITIONAL_LIGHTS _MAIN_LIGHT_SHADOWS
+        passType: 13
+      - keywords: FOG_LINEAR _ADDITIONAL_LIGHTS _MAIN_LIGHT_SHADOWS_CASCADE
+        passType: 13
+  - first: {fileID: 4800000, guid: b3549e0e064776146b4e6e510a9cf7af, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: 9e803df4d9778734a901c9d74a7ddf79, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 0
+  - first: {fileID: 4800000, guid: daea0e9b9f492cc439dd6061687af19a, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+      - keywords: _EMISSION
+        passType: 13
+  - first: {fileID: 4800000, guid: 6a7c0c1bb6941dd4db00a67b6fa355c9, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: 
+        passType: 13
+  - first: {fileID: 4800000, guid: b021b4a79f55ce94e8b55145c32587ab, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: 
+        passType: 13
+  - first: {fileID: 4800000, guid: c5e8c24bad745784d87300fcf4672ed7, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+  - first: {fileID: 4800000, guid: ba9b643845c73cc4fbc5500922f91288, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 13
+      - keywords: _USEMASK1_ON _USEMASK2_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: 244299e46a0177a41969a42900489b3c, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: FOG_LINEAR
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: 
+        passType: 13
+      - keywords: FOG_LINEAR
+        passType: 13
+      - keywords: FOG_LINEAR _ADDITIONAL_LIGHTS _MAIN_LIGHT_SHADOWS
+        passType: 13
+      - keywords: FOG_LINEAR _ADDITIONAL_LIGHTS _MAIN_LIGHT_SHADOWS_CASCADE
+        passType: 13
+  - first: {fileID: 4800000, guid: 9f1c9971a93d627488ce46d073f337be, type: 3}
+    second:
+      variants:
+      - keywords: 
+        passType: 8
+      - keywords: 
+        passType: 11
+      - keywords: _USENORMALMAP_ON
+        passType: 11
+      - keywords: 
+        passType: 13
+      - keywords: _USENORMALMAP_ON
+        passType: 13
